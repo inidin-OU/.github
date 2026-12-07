@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions and ideas
-    url: https://github.com/orgs/example-org/discussions
-    about: Ask how something works, or discuss an idea before it becomes a proposal.
-  - name: Getting help
-    url: https://github.com/example-org/.github/blob/main/SUPPORT.md
-    about: Where each project's documentation and support are.
+  - name: Documentation and getting help
+    url: https://github.com/inidin-OU/.github/blob/main/SUPPORT.md
+    about: Find the right project, documentation, installation support and private reporting route.
+  - name: Academy project overview
+    url: https://github.com/inidin-OU
+    about: Understand the projects and their public availability before choosing a repository.

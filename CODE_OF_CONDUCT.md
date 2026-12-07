@@ -1,6 +1,6 @@
 # Code of conduct
 
-The projects of Example Operator are built by people with different backgrounds, languages and levels of
+The projects of inidin OÜ are built by people with different backgrounds, languages and levels of
 experience. We want everyone who takes part to be able to do so without harassment, whether they
 report a bug, review a pull request or ask a question.
 
@@ -24,7 +24,7 @@ report a bug, review a pull request or ask a question.
 
 ## Where it applies
 
-In every space of the projects of Example Operator: repositories, issues, pull requests, discussions, and
+In every space of the projects of inidin OÜ: repositories, issues, pull requests, discussions, and
 any other channel where someone acts on behalf of a project.
 
 ## Reporting
@@ -33,7 +33,7 @@ Write to the maintainers of the project concerned:
 
 | Project | Address |
 |---|---|
-| Academy (`academy-*`) | **conduct@example.org** |
+| Academy (`academy-*`) | [conduct@i3-innovation.com](mailto:conduct@i3-innovation.com) |
 
 Only the maintainers read these reports, and we keep them confidential. We answer every report. We
 may then take any action we find fitting, from a private word to a permanent ban. A maintainer who
