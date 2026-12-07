@@ -60,13 +60,13 @@ The public repository currently contains the project overview and licence. Appli
 ## How the projects work together
 
 ```mermaid
-flowchart LR
-  People["Learners and educators"] --> Portal["Academy Portal"]
-  Portal --> Database[("Database")]
+flowchart TB
+  People["Learners<br/>and educators"] --> Portal["Academy Portal"]
   Team["Platform team"] --> Admin["Academy Admin"]
-  Admin -->|"Own schemas and platform jobs"| Database
-  Portal -->|"Lab runs and sessions"| Lab["Academy Lab Node"]
-  Companion["Learning Companion<br/>Application code not yet public"] -.->|"Client integration"| Portal
+  Companion["Companion app<br/>Code not public"] -.-> Portal
+  Portal --> Database[("Database")]
+  Admin -->|"Platform jobs"| Database
+  Portal -->|"Lab sessions"| Lab["Lab Node"]
 ```
 
 The portal and admin console have separate authentication. Lab nodes supply execution environments, while the companion is a client of the portal. The [project architecture and contribution flow](https://github.com/inidin-OU/academy-portal/blob/main/docs/open-source.md) explain the boundaries and how public contributions reach the source repositories.
